@@ -32,7 +32,7 @@ A responsive, feature-rich web stopwatch built with modern HTML5, CSS3, and Java
 
 
 
-##🛠️ Built With
+🛠️ Built With
 HTML5: Semantic document structure.
 
 CSS3: Custom properties (CSS variables), Flexbox, and CSS animations.
@@ -40,7 +40,7 @@ CSS3: Custom properties (CSS variables), Flexbox, and CSS animations.
 JavaScript (ES6+): Vanilla DOM manipulation, interval timers, and Web Storage API.
 
 
-##🚀 Getting Started
+🚀 Getting Started
 Clone the repository:
 
 Bash
@@ -51,7 +51,7 @@ Bash
 cd stopwatch
 Open index.html in your browser or run via VS Code Live Server.
 
-##👤 Author
+👤 Author
 Leon Jananeh
 
 LinkedIn: leon-jananeh
